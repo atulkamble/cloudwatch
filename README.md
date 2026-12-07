@@ -1,4 +1,4 @@
-# AWS CloudWatch
+# AWS | CloudWatch
 
 ## 1. Introduction to Amazon CloudWatch
 
